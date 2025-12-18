@@ -1,0 +1,113 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+
+}
+html, body{
+  height: 100%;
+  width: 100%;
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 3vw;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+
+}
+.card{
+  height: 48vh;
+  width: 20vw;
+  background-color: rgb(220, 223, 226);
+  border-radius: 2vw;
+  padding: 1vw 0.3vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+  
+}
+.card .top{
+  /* width: 100vw; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+
+}
+
+.top img{
+  height: 6vh;
+  width: 3vw;
+  border-radius: 50%;
+  border: 2px solid rgb(239, 235, 236);
+
+}
+.top button{
+  display: flex;
+  align-items: center;
+  border: 1px solid #aba8a8;
+  padding: 4px 8px;
+  font-size: 14px;
+  gap: 2px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #3f3e3e;
+}
+.center{
+  padding: 15px;
+  margin-bottom: 6vw;
+}
+.center h3{
+  font-size: 12px;
+  font-weight: 500;
+  color: #717070;
+  
+}
+.center h2{
+  font-size: 20px;
+  font-weight: 100;
+}
+.center .tag{
+  display: flex;
+  
+  gap: 10px;
+  margin-top: 5px;
+
+}
+.center .tag h4{
+  border: 1.5px solid #8b8b8b;
+  font-weight: 500;
+  border-radius: 4px;
+  font-size: 15px;
+  padding: 3px 4px;
+  background-color: rgb(195, 196, 198);
+  color: #111;
+}
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #8f8a8a;
+  padding: 15px;
+  
+}
+.bottom p{
+   font-size: 12px;
+  font-weight: 500;
+  color: #717070;
+
+}
+.bottom button{
+  background-color: rgb(53, 51, 51);
+  font-weight: 500;
+  padding: 2px 4px;
+  font-size: 15px;
+  color: #ffffff;
+  border-radius: 4px;
+}
